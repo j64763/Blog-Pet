@@ -1,0 +1,98 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Manrope", sans-serif;
+    background-color: #F5DEB3;
+    font-size: 20px;
+         
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.grade img {
+    /* width: 25vw; */
+    width: 100%;
+    height: 40vh;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+section {
+    border: 1px solid;
+    padding: 30px;
+    margin: 30px;
+    background-color: rgb(255, 248, 240);
+    border-radius: 10px;
+
+}
+
+
+
+p {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+table,th,tr,td {
+    border: 1px solid;
+    border-collapse: collapse;
+    padding: 30px;
+}
+
+th {
+    background-color: rgb(121, 61, 39);
+    color: white;
+}
+
+h1 {
+    color: rgb(122, 33, 0);
+    text-align: center;
+    margin: 30px;
+}
+
+h2 {
+    color: rgb(121, 61, 39);
+    text-align: center;
+}
+
+h3 {
+     margin-top: 30px;
+    margin-bottom: 30px;
+    color: rgb(121, 61, 39);
+    text-align: center;
+}
+
+button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #ddc089;
+
+
+}
+
+strong {
+    color: rgb(68, 34, 21);
+}
+
+li {
+    margin-left: 30px;
+    line-height: 50px;
+}
+
+.data-publicacao {
+    font-style: italic;
+    color: rgb(70, 70, 70);
+
+}
