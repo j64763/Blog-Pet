@@ -14,10 +14,13 @@
 <body>
     <header>
         <h1>Cuidados Pets &#128054; </h1>
+        <nav>
+
+        </nav>
     </header>
     <main>
         <!-- primeira section -->
-        <section>
+        <section class="conteudo-principal">
             <h2>Cuidados básicos com o seu cachorro</h2>
             <p class="data-publicacao">18 de julho de 2025</p>
             <p>Bem-vindo ao nosso blog sobre cachorros de estimação! Neste espaço, você encontrará informações e dicas
@@ -34,13 +37,50 @@
                 <li><strong>Consultas ao veterinário:</strong> consulte regularmente um veterinário para garantir que
                     seu cachorro esteja saudável e receba os cuidados necessários.</li>
             </ul>
-            <h3>Raças de cachorro</h3>
-            <p>Existem muitas raças de cachorro, cada uma com suas características e personalidades únicas. Algumas das
-                raças mais populares incluem:</p>
-        </section>
-        <section>
 
-            <table>
+        </section>
+        <section class="racas">
+            <article class="art-paragrafo">
+                <h3>Raças de cachorro</h3>
+                <p>Existem muitas raças de cachorro, cada uma com suas características e personalidades únicas. Algumas
+                    das
+                    raças mais populares incluem:</p>
+            </article>
+
+            <article class="card-racas">
+                <h4>Labrador Retriever</h4>
+                <img src="./imagens/labrador-retriever.jpg" alt="Imagem de um labrador">
+                <p>Uma das raças mais populares do mundo, o labrador é conhecido por ser amigável, leal e
+                    inteligente</p>
+            </article>
+
+            <article class="card-racas">
+                <h4>Golden Retriever</h4>
+                <img src="./imagens/golden-retriever.jpg" alt="imagem de um golden retriever">
+                <p>Outro favorito popular, o golden retriever é um cachorro amigável e afetuoso que adora
+                    brincar.</p>
+            </article>
+            <article class="card-racas">
+                <h4>Poodle</h4>
+                <img src="./imagens/poodle.jpg" alt="">
+                <p>Uma raça inteligente e brincalhona, o poodle vem em três tamanhos diferentes e é uma ótima
+                    opção para pessoas com alergias.</p>
+            </article>
+            <article class="card-racas">
+                <h4>Bulldog Inglês</h4>
+                <img src="./imagens/bulldog-ingles.jpg" alt="Foto de um bulldog ingles">
+                <p>Um cachorro amigável e leal, o bulldog inglês é uma raça tranquila e de baixa energia</p>
+
+            </article>
+            <article class="card-racas">
+                <h4>Pastor Alemão</h4>
+                <img src="./imagens/pastor-alemao.jpg" alt="Foto de um pastor alemão">
+                <p>Uma raça inteligente e corajosa, o pastor alemão é frequentemente usado como cão policial ou
+                    de guarda</p>
+            </article>
+
+            <!--  
+                <table>
                 <thead>
                     <tr>
                         <th>Raça</th>
@@ -74,6 +114,7 @@
                     </tr>
                 </tbody>
             </table>
+            -->
         </section>
 
         <section>
@@ -105,58 +146,82 @@
             <div id="imagens-galeria" class="grade"></div>
         </section>
 
+        <section class="pesquisa">
+            <h2>Pesquisar Raças</h2>
+            <input type="text" id="campo-filtro" placeholder="Escolha uma raça">
+
+            <ul id="resultado">
+
+            </ul>
+
+        </section>
+
         <!-- segunda section -->
         <section>
-            <h2>Sinais de que seu cachorro precisa de ajuda veterinária</h2>
-            <p class="data-publicacao">15 de julho de 2025</p>
-            <p>Saber reconhecer quando seu cachorro não está bem é fundamental para garantir sua saúde e bem-estar.
-                Muitas vezes, os pets não conseguem demonstrar claramente que estão sentindo dor ou desconforto, por
-                isso é importante estar atento aos sinais.</p>
+            <article>
+                <h2>Sinais de que seu cachorro precisa de ajuda veterinária</h2>
+                <p class="data-publicacao">15 de julho de 2025</p>
+                <p>Saber reconhecer quando seu cachorro não está bem é fundamental para garantir sua saúde e bem-estar.
+                    Muitas vezes, os pets não conseguem demonstrar claramente que estão sentindo dor ou desconforto, por
+                    isso é importante estar atento aos sinais.</p>
+            </article>
+
+            <article>
+                <h3>Sinais de emergência - procure ajuda imediatamente</h3>
+                <ul>
+                    <li><strong>Dificuldade para respirar: </strong>respiração ofegante excessiva, língua azulada ou
+                        respiração muito rápida</li>
+                    <li><strong>Vômitos frequentes: </strong>especialmente se houver sangue ou se o animal não conseguir
+                        manter água no estômago</li>
+                    <li><strong>Diarreia com sangue: </strong>pode indicar problemas intestinais sérios</li>
+                    <li><strong>Convulsões: </strong>movimentos descontrolados, perda de consciência</li>
+                    <li><strong>Inchaço abdominal: </strong>barriga muito inchada e rígida, especialmente em cães
+                        grandes
+                    </li>
+                    <li><strong>Ferimentos graves: </strong>cortes profundos, fraturas óbvias ou sangramento intenso
+                    </li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Sinais que merecem atenção - agende uma consulta</h3>
+                <ul>
+                    <li><strong>Perda de apetite: </strong>não comer por mais de 24 horas</li>
+                    <li><strong>Letargia: </strong>muito quieto, sem energia para brincar ou passear</li>
+                    <li><strong>Mudanças no comportamento: </strong>agressividade incomum ou isolamento</li>
+                    <li><strong>Problemas urinários: </strong>dificuldade ou dor ao urinar, urina com sangue</li>
+                    <li><strong>Tosse persistente: </strong>tosse que dura mais de alguns dias</li>
+                    <li><strong>Coceira excessiva: </strong>se coçar constantemente, feridas na pele</li>
+                </ul>
+
+            </article>
+
+
+            <article>
+                <h3>Como agir em uma emergência</h3>
+                <ol>
+                    <li><strong>Mantenha a calma: </strong>animais sentem nosso nervosismo e podem ficar mais agitados
+                    </li>
+                    <li><strong>Ligue para o veterinário: </strong> explique a situação e siga as orientações</li>
+                    <li><strong>Transporte seguro: </strong>use uma manta ou toalha para carregar o animal com cuidado
+                    </li>
+                    <li><strong>Não dê medicamentos: </strong>nunca dê remédios humanos sem orientação veterinária</li>
+                    <li><strong>Observe e anote: </strong>registre os sintomas para relatar ao veterinário</li>
+                </ol>
+                <p>
+                    Lembre-se: é sempre melhor prevenir do que remediar. Consultas regulares ao veterinário ajudam a
+                    identificar problemas antes que se tornem graves. Quando em dúvida, sempre consulte um profissional
+                    -
+                    seu cachorro agradecerá!
+                </p>
+            </article>
+
         </section>
 
-        <section>
-            <h3>Sinais de emergência - procure ajuda imediatamente</h3>
-            <ul>
-                <li><strong>Dificuldade para respirar: </strong>respiração ofegante excessiva, língua azulada ou
-                    respiração muito rápida</li>
-                <li><strong>Vômitos frequentes: </strong>especialmente se houver sangue ou se o animal não conseguir
-                    manter água no estômago</li>
-                <li><strong>Diarreia com sangue: </strong>pode indicar problemas intestinais sérios</li>
-                <li><strong>Convulsões: </strong>movimentos descontrolados, perda de consciência</li>
-                <li><strong>Inchaço abdominal: </strong>barriga muito inchada e rígida, especialmente em cães grandes
-                </li>
-                <li><strong>Ferimentos graves: </strong>cortes profundos, fraturas óbvias ou sangramento intenso</li>
-            </ul>
-        </section>
 
-        <section>
-            <h3>Sinais que merecem atenção - agende uma consulta</h3>
-            <ul>
-                <li><strong>Perda de apetite: </strong>não comer por mais de 24 horas</li>
-                <li><strong>Letargia: </strong>muito quieto, sem energia para brincar ou passear</li>
-                <li><strong>Mudanças no comportamento: </strong>agressividade incomum ou isolamento</li>
-                <li><strong>Problemas urinários: </strong>dificuldade ou dor ao urinar, urina com sangue</li>
-                <li><strong>Tosse persistente: </strong>tosse que dura mais de alguns dias</li>
-                <li><strong>Coceira excessiva: </strong>se coçar constantemente, feridas na pele</li>
-            </ul>
 
-        </section>
 
-        <section>
-            <h3>Como agir em uma emergência</h3>
-            <ol>
-                <li><strong>Mantenha a calma: </strong>animais sentem nosso nervosismo e podem ficar mais agitados</li>
-                <li><strong>Ligue para o veterinário: </strong> explique a situação e siga as orientações</li>
-                <li><strong>Transporte seguro: </strong>use uma manta ou toalha para carregar o animal com cuidado</li>
-                <li><strong>Não dê medicamentos: </strong>nunca dê remédios humanos sem orientação veterinária</li>
-                <li><strong>Observe e anote: </strong>registre os sintomas para relatar ao veterinário</li>
-            </ol>
-            <p>
-                Lembre-se: é sempre melhor prevenir do que remediar. Consultas regulares ao veterinário ajudam a
-                identificar problemas antes que se tornem graves. Quando em dúvida, sempre consulte um profissional -
-                seu cachorro agradecerá!
-            </p>
-        </section>
+
 
     </main>
 
